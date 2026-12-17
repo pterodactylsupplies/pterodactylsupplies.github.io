@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Pterodactyl Supplies</title>
+<meta http-equiv="refresh" content="0; url=https://pterodactyl.supplies/">
+<script>
+  // Old links under /numbers go to Collective Bingo, everything else to the main site.
+  var p = location.pathname;
+  location.replace(/^\/numbers(\/|$)/.test(p)
+    ? "https://numbers.pterodactyl.supplies/" + location.hash
+    : "https://pterodactyl.supplies/");
+</script>
+</head>
+<body><p>Moved to <a href="https://pterodactyl.supplies/">pterodactyl.supplies</a>.</p></body>
+</html>
